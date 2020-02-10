@@ -1,0 +1,5 @@
+- mkdir __test__
+- touch input.test.js or whatever file name you have, add test.js to end of name
+- describe(): a block of it() statements within it
+- it() : describes a test
+- expect() : called in callback function within it(); says what you expect the thing to do
