@@ -71,3 +71,18 @@ Input.prototype.parseInput = function(args) {
  }
 }
 ```
+
+### Tests
+- A test in jest is composed of:
+    - `it()` function: expresses a block of expectations for whether a pass should test or not, comprised of `expect()` functions
+    - `expect()` functions: express specific expectations
+
+```javascript
+describe('Addition functions', () => {
+  it('2 + 2 should equal 4', () => {
+    expect(2 + 2).not.toEqual(5);
+  }
+}
+```
+
+- You generally want a test for every method on an object.
