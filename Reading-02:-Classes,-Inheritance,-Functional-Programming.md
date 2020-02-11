@@ -10,7 +10,7 @@
     - A function that operates on other functions.
     - Takes in function as an input or returns it as output.
 
-To sum up functional program, the main parts are:
+To sum up functional programming, the main parts are:
 - Pure functions
 - Higher order functions (map, reduce, filter, etc.)
 - Immutable State
