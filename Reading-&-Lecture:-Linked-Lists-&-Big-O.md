@@ -87,5 +87,22 @@ while(true) {
   current += next;
   next += temp;
   this.append(newNode(next, null));
-
+}
 ```
+O(n^2): every time you append, you have to traverse
+- In general, if you have a loop within a loop, you are looking at exponential complexity.  It's a 2 dimensional object.
+
+```javascript
+generateNextFibNode() {
+  let previous = null;
+  let current = this.head;
+  while (current.next !== null) {
+    previous = current;
+    current = current.next;
+  }
+  this.append(new Node((current.value + previous.value), null);
+}
+```
+O(n): only creating one node, no additional data structures are being created
+
+#### Space Complexity
