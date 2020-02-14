@@ -59,3 +59,16 @@ or
 const b = new Node(b, null);
 const a = new Node(a, b);
 ```
+
+
+### Big O
+
+![Big O](https://miro.medium.com/max/3028/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg)
+- How long will something take to run, how will it scale
+- O(1):
+```javascript
+function add(x, y) {
+return x + y;
+}
+```
+- O(n): Linear Time - as the size of its input goes up, the time it takes to run goes up in a linear manner
