@@ -72,3 +72,20 @@ return x + y;
 }
 ```
 - O(n): Linear Time - as the size of its input goes up, the time it takes to run goes up in a linear manner
+
+
+
+##### Fibonacci
+```javascript
+let currentNode = this.head;
+let current = 0;
+let next = 1;
+let temp;
+
+while(true) {
+  temp = current;
+  current += next;
+  next += temp;
+  this.append(newNode(next, null));
+
+```
