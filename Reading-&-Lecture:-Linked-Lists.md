@@ -22,3 +22,40 @@
 Sources:
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html
 https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d
+
+
+
+
+Lecture:
+- Arrays are random access - you can access any point at anytime you want.
+- Linked lists have to be traversed to get where you want.
+- If you delete an element from an array, it's less efficient.  In a linked list all you have to do is adjust the pointer.
+
+```javascript
+class LinkedList {
+  constructor(head) {
+    this.head = head;
+  }
+}
+
+class Node {
+  constructor(value, next) {
+    this.value = value;
+    this.next = next;
+  }
+
+// traversal
+  append(node) {
+    let current = this.head;
+    while(current.next !== null) {
+      current = current.next;
+    }
+    current.next = node;
+  }
+}
+
+const a = new Node(a, newNOde(b, null));
+or
+const b = new Node(b, null);
+const a = new Node(a, b);
+```
