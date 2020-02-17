@@ -15,9 +15,9 @@
 * The first line contains the HTTP version, Status Code, and Status Message
 * The following lines are the request headers.  The header section is terminated with an empty line.
 
-## REST (Representation State Transfer)
+## REST (Representational State Transfer)
 * It is a way to reference, manipulate and transfer state.
-* The RESTful endpoint is a URI that identifies the resource.
+* The RESTful endpoint is a URL that identifies the resource.
 * You are able to effect state. In other words, performing CRUD operations over http.
 REST Method	CRUD Operation	Function
 
