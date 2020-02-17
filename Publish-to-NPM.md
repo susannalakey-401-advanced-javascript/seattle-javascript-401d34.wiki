@@ -12,3 +12,6 @@
 * ACP to github
 * npm publish
 * npm install -g @slakey/notesy
+
+If it complains about it being private:
+npm publish --access public
