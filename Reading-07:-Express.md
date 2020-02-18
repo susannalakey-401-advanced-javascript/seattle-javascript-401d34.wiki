@@ -5,6 +5,9 @@ app.get('/thing', (req,res) => {})
 ```
     - In other words, when an event happens on the server at /thing, run the following function
 * The Request Object
+* Has 2 pieces:
+  - Header: status, version, etc.
+  - Body: business end of things
 ```javascript
 (req,...)
 ```
