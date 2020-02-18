@@ -26,8 +26,8 @@ REST Method	CRUD Operation	Function
 | :---        |    :----:   |          ---: |
 | GET      |READ       | Retrieve 1 or More Records   |
 | POST   | CREATE        | Create a new record     |
-|PUT    | UPDATE |   Update a record through replacement (Put it back) |
-|PATCH | UPDATE	  | Update a record (just the parts that changed) |
+|PUT    | UPDATE |   Update a record and replace entire object |
+|PATCH | UPDATE	  | Update a record and replace the pieces you care about |
 |DESTROY | DELETE | Remove a record |
 
 * RESTful endpoints deliver data in JSON format.
