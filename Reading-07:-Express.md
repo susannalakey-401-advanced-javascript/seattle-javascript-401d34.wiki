@@ -10,7 +10,7 @@ app.get('/thing', (req,res) => {})
 ```
 * The Response Object
 ```javascript
-(...,req)
+(...,res)
 ```
     - Sends data back to the server
 
