@@ -29,6 +29,9 @@ REST Method	CRUD Operation	Function
 |PUT    | UPDATE |   Update a record and replace entire object |
 |PATCH | UPDATE	  | Update a record and replace the pieces you care about |
 |DESTROY | DELETE | Remove a record |
+|TRACE | ...| send requested input back to user (debugging) |
+|HEAD | ..| only sends back header, no body |
+|OPTIONS | ...| describes communication options for the specified resource |
 
 * RESTful endpoints deliver data in JSON format.
 
