@@ -3,7 +3,7 @@
 ```javascript
 app.get('/thing', (req,res) => {})
 ```
-  - In other words, when an event happens on the server at /thing, run the following function
+    - In other words, when an event happens on the server at /thing, run the following function
 * The Request Object
 ```javascript
 (req,...)
@@ -12,7 +12,7 @@ app.get('/thing', (req,res) => {})
 ```javascript
 (...,req)
 ```
-  - Sends data back to the server
+    - Sends data back to the server
 
 ### Express Middleware
 * Series of functions that the request goes through
