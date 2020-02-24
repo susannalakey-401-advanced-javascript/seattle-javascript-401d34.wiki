@@ -14,8 +14,16 @@ class Stack {
   peek() {
     return this.storage[0];
   }
+ 
+  push(value) {
+    // unshift returns the new length of the array
+    this.storage.unshift(value);
+  }
 
-
+  pop() {
+    // shift method does everything we need it to do
+    return this.storage.shift();
+  }
 }
 ```
 
@@ -30,6 +38,19 @@ class Stack {
 class Queue {
   constructor() {
     this.storage = [];
+  }
+
+  peek() {
+    return this.storage.length === 0 ? null : this.storage[0];
+  }
+
+  enqueue(value) {]
+    // push returns the new length
+    return this.storage.push(value);
+  }
+
+  dequeue() {
+    this.storage.shift();
   }
 }
 ```
