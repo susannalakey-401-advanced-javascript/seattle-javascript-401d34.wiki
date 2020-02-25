@@ -13,7 +13,7 @@
 
 ### Access Code
 * the client will need to grant the application permission. T o do this you will need to provide an <a> tag
-* The <a> tag will take them to the authorization page
+* The ```<a>``` tag will take them to the authorization page
 
 ### Access Token
 * The authorization service will redirect to a provided redirect URI callback with a code. Once you have the code you can exchange it for an access token by making a POST request.
