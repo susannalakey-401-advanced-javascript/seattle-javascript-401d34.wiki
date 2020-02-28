@@ -21,8 +21,8 @@
   - Goes through each level of the tree node-by-node.  Uses a queue to traverse the tree.
 
 * Big O
-- The Big O time complexity will be O(n)
-* The Big O space complexity for inserting a node using breadth first insertion will be O(w), with w being the largest width of the tree.
+  - The Big O time complexity will be O(n)
+  - The Big O space complexity for inserting a node using breadth first insertion will be O(w), with w being the largest width of the tree.
 
 #### Binary Search Trees
 * Nodes are organized in a way where all values that are smaller than the root are placed to the left and all values larger than the root are placed to the right.
