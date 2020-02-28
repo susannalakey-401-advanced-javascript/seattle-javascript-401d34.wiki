@@ -25,5 +25,5 @@
 * The Big O space complexity for inserting a node using breadth first insertion will be O(w), with w being the largest width of the tree.
 
 #### Binary Search Trees
-* Nodes are organized in a way where all values that are smaller than the root are place to the left and all values larger than the root are place to the right.
+* Nodes are organized in a way where all values that are smaller than the root are placed to the left and all values larger than the root are placed to the right.
 * Searching is quickly because you can first compare the number you are looking for to the root.  If your number is smaller, go left.  If it's bigger, go right.
