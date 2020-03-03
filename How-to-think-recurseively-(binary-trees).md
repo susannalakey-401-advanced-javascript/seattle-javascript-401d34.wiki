@@ -15,4 +15,17 @@ function fizzBuzzTree(node) {
 }
 
 // write function for fizzify
+
+
+// class tree version
+function fizzBuzzTree(tree) {
+  let newRoot = fizzBuzzTreeHelper(tree.root);
+  return new Tree(newRoot);
+}
+
+function fizzBuzzTreeHelper(node){
+ ...
+  
+}
 ```
+
