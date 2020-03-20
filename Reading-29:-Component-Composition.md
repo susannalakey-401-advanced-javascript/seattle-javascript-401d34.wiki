@@ -21,6 +21,6 @@
 
 ```
 
-``` Component Composition - Using logic-less Children
+ Component Composition - Using logic-less Children
 * Used when children are pre-rendered and need to display them as a whole
 
