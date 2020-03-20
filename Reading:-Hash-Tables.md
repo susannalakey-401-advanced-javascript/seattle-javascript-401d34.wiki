@@ -10,16 +10,16 @@
   - library
 
 * What are hashtables?
-* A data structure that utilizes key value pairs. Every Node or Bucket has a key and a value
-* The point is to be able to store a key and be able to quickly retrieve it
-* We do this with a hash, which is the ability to encode the key what will map to a specific location in the data structure that we can use to retrieve the value.
-* This lookup can be done in O(1) time complexity.
+   - A data structure that utilizes key value pairs. Every Node or Bucket has a key and a value
+  - The point is to be able to store a key and be able to quickly retrieve it
+  - We do this with a hash, which is the ability to encode the key what will map to a specific location in the data structure that we can use to retrieve the value.
+  - This lookup can be done in O(1) time complexity.
 
-* The hash function takes a key and returns an integer
-* This integer is used to determine where the key/value pair is placed in the array
-* This hash code is used again to read something from the hash map.  
-  - Take the key and run it through the hash code to get a number
-  - Use that number to index the array
+  - The hash function takes a key and returns an integer
+  - This integer is used to determine where the key/value pair is placed in the array
+  - This hash code is used again to read something from the hash map.  
+    - Take the key and run it through the hash code to get a number
+    - Use that number to index the array
 
 #### Structure
 * Hashing
