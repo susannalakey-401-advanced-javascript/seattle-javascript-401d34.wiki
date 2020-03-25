@@ -19,9 +19,9 @@ At the app level:
 ```javascript
 <SettingsContext>
   <Content />
-
-* At the low level any component can become a consumer and receive the state from context
 ```
+* At the low level any component can become a consumer and receive the state from context
+
 
 * When working a class style component you can attach to context 2 ways:
 1. Wrap the component and use a function to get the context object. 
