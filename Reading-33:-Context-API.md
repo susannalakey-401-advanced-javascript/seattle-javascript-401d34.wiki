@@ -19,6 +19,7 @@ At the app level:
 ```javascript
 <SettingsContext>
   <Content />
+</SettingsContext>
 ```
 * At the low level any component can become a consumer and receive the state from context
 
