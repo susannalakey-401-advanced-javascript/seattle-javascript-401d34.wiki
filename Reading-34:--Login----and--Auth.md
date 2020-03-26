@@ -25,5 +25,5 @@ Example:
 
 ```
 
-* This div will only show if you are logged in and have read permissions.
+* This ```<div>``` will only show if you are logged in and have read permissions.
       
