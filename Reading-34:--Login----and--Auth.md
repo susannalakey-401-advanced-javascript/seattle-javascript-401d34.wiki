@@ -6,7 +6,7 @@
     - How do we determine this?
   - How do we make it easy to use?
 
-* <Auth /> component
+* ```<Auth />``` component
   - Based on your permissions when you login, it will either give you access to a component or jsx or it it will hide it.
   - Can't use Redux. Don't want to force the users into a specific state management system.
 
@@ -16,7 +16,7 @@ Example:
     <div />
   </Auth>
 ```
-* The above <div> will only appear if you are logged in.
+* The above ```<div>``` will only appear if you are logged in.
 
 ```javscript 
  <Auth capability="read">
