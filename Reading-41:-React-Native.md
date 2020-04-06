@@ -26,7 +26,7 @@ export default HelloWorldApp
 
 * As you can see, the View and Text components are imported from React Native.
 * View renders a container.  Text is what allows us to render Text in React Native.
-* Within View, sever styles are applied.
+* Within View, several styles are applied.
 
 ##### Expo
 * The dev environment used
